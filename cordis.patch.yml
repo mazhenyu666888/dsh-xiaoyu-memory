@@ -1,0 +1,8 @@
+# 记忆插件的挂载声明。
+#
+# id 是插件在 cordis 里的实例名，name 是 npm 包名，两者分开：
+# 如果以后注册设置面板，命名空间要与 id 一致，否则 settings.write 找不到可写目标。
+- insert:
+    - id: xiaoyu-memory
+      name: dsh-xiaoyu-memory
+      config: {}
